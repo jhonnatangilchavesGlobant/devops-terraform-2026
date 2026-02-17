@@ -5,16 +5,16 @@ module "networking" {
   proyecto = var.proyecto
   tags     = var.tags
   zonas_disponibilidad = [
-    "eu-west-1a",
-    "eu-west-1b",
-    "eu-west-1c"
+    "us-west-2a",
+    "us-west-2b",
+    "us-west-2c"
   ]
 
 }
 
 
 module "ec2" {
-  source = "./modules/ec2"
+  source = "./modules/instance"
 
   proyecto = "${var.proyecto}-ec2"
   tags     = var.tags
